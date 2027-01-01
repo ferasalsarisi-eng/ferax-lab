@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import SquadBuilder from './SquadBuilder';
 import type { ReactNode } from 'react';
 
 import {
@@ -298,7 +299,10 @@ export default function App() {
         </header>
 
         <section className="content">
-
+  {tab === 'Squad Builder' && data ? (
+    <SquadBuilder data={data} />
+  ) : (
+<>
           {/* HERO */}
 
           <div className="hero">
@@ -660,7 +664,8 @@ export default function App() {
               DATA FROM FPL PUBLIC API
             </span>
           </footer>
-
+</>
+)}
         </section>
 
       </main>
