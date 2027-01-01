@@ -17,7 +17,17 @@ import {
   Sparkles,
   Trophy,
   Users,
-  X
+  {ar ? (
+  {
+    Overview: 'الرئيسية',
+    'Squad Builder': 'بناء الفريق',
+    'Team Analysis': 'تحليل الفريق',
+    'Captain AI': 'اختيار الكابتن',
+    'Player Lab': 'مختبر اللاعبين',
+    'Fixture Matrix': 'جدول المباريات',
+    Alerts: 'التنبيهات'
+  }[name]
+) : name}
 } from 'lucide-react';
 
 type Player = {
